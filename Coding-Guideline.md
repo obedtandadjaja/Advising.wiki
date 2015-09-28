@@ -2,10 +2,7 @@
 
 ##General
 1. Brackets should be on another line for better code-reading purposes
-    `$('haha').click(function()
-{
-// Code
-    });`
+2. Long codes (≥ 250 lines), need to be separated to components
 
 ## Variable Naming 
 1. Be as explicit as possible in describing a variable name.
