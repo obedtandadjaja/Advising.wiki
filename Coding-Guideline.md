@@ -2,10 +2,10 @@
 
 ##General
 1. Brackets should be on another line:
-$('haha').click(function()
-{
-// Code
-});
+    $('haha').click(function()
+    {
+    // Code
+    });
 
 ## Variable Naming 
 1. Be as explicit as possible in describing a variable name.
