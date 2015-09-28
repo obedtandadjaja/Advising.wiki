@@ -1,11 +1,11 @@
 # Coding Guideline
 
 ##General
-1. Brackets should be on another line:
-    $('haha').click(function()
-    {
-    // Code
-    });
+1. Brackets should be on another line for better code-reading purposes
+    `$('haha').click(function()`
+    `{`
+    `// Code`
+    `});`
 
 ## Variable Naming 
 1. Be as explicit as possible in describing a variable name.
