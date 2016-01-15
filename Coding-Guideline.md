@@ -29,6 +29,8 @@
 
 5. Commit testings in another branch and make sure it works correctly before you merge it to the master branch.
 
+6. Layout partials are handy. Use them if necessary, especially when you are use a certain html code in multiple layouts.
+
 ##Variable Naming 
 1. Use readable, easy-to-identify names for variable names. Be very explicit with your variable naming, but also compact and short. The word "concentration" or "distribution" is long, but that doesn't mean you should shorten the word. Just keep it as explicit as possible for easy code-reading purposes.
 
