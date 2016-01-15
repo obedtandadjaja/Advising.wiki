@@ -45,3 +45,5 @@
 
 ##Database
 1. 4NF or BCNF
+
+2. Column names should be as explicit yet as compact as possible.
