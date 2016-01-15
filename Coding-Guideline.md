@@ -2,6 +2,10 @@
 
 ##General
 1. Brackets should be on another line for better code-reading purposes
+    if condition
+    {
+        code
+    }
 2. Long codes (≥ 250 lines), need to be separated to components
 3. Do not forget to do documentations for the code that you have done
 
